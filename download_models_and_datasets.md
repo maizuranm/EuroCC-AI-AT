@@ -1,0 +1,14 @@
+Download the models and datasets to a local folder using the following commands:
+
+```
+cd /gpfs/data/fs70824/LLMs_models_datasets/
+
+huggingface-cli download --repo-type model --local-dir ./models/microsoft--phi-3.5-mini-instruct "microsoft/Phi-3.5-mini-instruct"
+huggingface-cli download --repo-type model --local-dir ./models/unsloth--Phi-3.5-mini-instruct-bnb-4bit "unsloth/Phi-3.5-mini-instruct-bnb-4bit"
+huggingface-cli download --repo-type model --local-dir ./models/distilbert--distilbert-base-uncased "distilbert/distilbert-base-uncased"
+huggingface-cli download --repo-type model --local-dir ./models/mistralai--Mistral-7B-Instruct-v0.3 "mistralai/Mistral-7B-Instruct-v0.3"
+
+huggingface-cli download --repo-type dataset --local-dir ./datasets/stanfordnlp--imdb "stanfordnlp/imdb"
+huggingface-cli download --repo-type dataset --local-dir ./models/openlifescienceai--medmcqa "openlifescienceai/medmcqa"
+huggingface-cli download --repo-type dataset --local-dir ./models/timdettmers--openassistant-guanaco "timdettmers/openassistant-guanaco"
+```
