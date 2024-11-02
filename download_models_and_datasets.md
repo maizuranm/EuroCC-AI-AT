@@ -9,6 +9,6 @@ huggingface-cli download --repo-type model --local-dir ./models/distilbert--dist
 huggingface-cli download --repo-type model --local-dir ./models/mistralai--Mistral-7B-Instruct-v0.3 "mistralai/Mistral-7B-Instruct-v0.3"
 
 huggingface-cli download --repo-type dataset --local-dir ./datasets/stanfordnlp--imdb "stanfordnlp/imdb"
-huggingface-cli download --repo-type dataset --local-dir ./models/openlifescienceai--medmcqa "openlifescienceai/medmcqa"
-huggingface-cli download --repo-type dataset --local-dir ./models/timdettmers--openassistant-guanaco "timdettmers/openassistant-guanaco"
+huggingface-cli download --repo-type dataset --local-dir ./datasets/openlifescienceai--medmcqa "openlifescienceai/medmcqa"
+huggingface-cli download --repo-type dataset --local-dir ./datasets/timdettmers--openassistant-guanaco "timdettmers/openassistant-guanaco"
 ```
