@@ -9,7 +9,7 @@ huggingface-cli download --repo-type model --local-dir ./models/distilbert--dist
 huggingface-cli download --repo-type model --local-dir ./models/mistralai--Mistral-7B-Instruct-v0.3 "mistralai/Mistral-7B-Instruct-v0.3"
 huggingface-cli download --repo-type model --local-dir /gpfs/data/fs70824/LLMs_models_datasets/models/google--bert-base-uncased "google-bert/bert-base-uncased"
 huggingface-cli download --repo-type model --local-dir /gpfs/data/fs70824/LLMs_models_datasets/models/facebookai--xlm-roberta-base "FacebookAI/xlm-roberta-base"
-uggingface-cli download --repo-type model --local-dir /gpfs/data/fs70824/LLMs_models_datasets/models/openai-community--gpt2 "openai-community/gpt2"
+huggingface-cli download --repo-type model --local-dir /gpfs/data/fs70824/LLMs_models_datasets/models/openai-community--gpt2 "openai-community/gpt2"
 
 huggingface-cli download --repo-type dataset --local-dir ./datasets/stanfordnlp--imdb "stanfordnlp/imdb"
 huggingface-cli download --repo-type dataset --local-dir ./datasets/openlifescienceai--medmcqa "openlifescienceai/medmcqa"
