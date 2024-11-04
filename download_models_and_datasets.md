@@ -15,4 +15,5 @@ huggingface-cli download --repo-type dataset --local-dir /gpfs/data/fs70824/LLMs
 huggingface-cli download --repo-type dataset --local-dir /gpfs/data/fs70824/LLMs_models_datasets/datasets/timdettmers--openassistant-guanaco "timdettmers/openassistant-guanaco"
 huggingface-cli download --repo-type dataset --local-dir /gpfs/data/fs70824/LLMs_models_datasets/datasets/dair-ai--emotion "dair-ai/emotion"
 huggingface-cli download --repo-type dataset --local-dir /gpfs/data/fs70824/LLMs_models_datasets/datasets/fancyzhx--ag_news "fancyzhx/ag_news"
+huggingface-cli download --repo-type dataset --local-dir /gpfs/data/fs70824/LLMs_models_datasets/datasets/abisee--cnn_dailymail "abisee/cnn_dailymail"
 ```
