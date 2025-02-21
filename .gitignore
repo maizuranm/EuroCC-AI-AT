@@ -3,3 +3,5 @@ logs/
 output/
 results/
 old/
+.virtual_documents/
+slurm-*.out
