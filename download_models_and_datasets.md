@@ -3,6 +3,7 @@ Download the models and datasets to a local folder using the following commands:
 ```
 huggingface-cli download --repo-type model --local-dir /gpfs/data/fs70824/LLMs_models_datasets/models/microsoft--phi-3.5-mini-instruct "microsoft/Phi-3.5-mini-instruct"
 huggingface-cli download --repo-type model --local-dir /gpfs/data/fs70824/LLMs_models_datasets/models/meta-llama--Llama-3.2-1B-Instruct "meta-llama/Llama-3.2-1B-Instruct"
+huggingface-cli download --repo-type model --local-dir /gpfs/data/fs70824/LLMs_models_datasets/models/unsloth--Llama-3.2-1B-Instruct "unsloth/Llama-3.2-1B-Instruct"
 huggingface-cli download --repo-type model --local-dir /gpfs/data/fs70824/LLMs_models_datasets/models/unsloth--Phi-3.5-mini-instruct-bnb-4bit "unsloth/Phi-3.5-mini-instruct-bnb-4bit"
 huggingface-cli download --repo-type model --local-dir /gpfs/data/fs70824/LLMs_models_datasets/models/distilbert--distilbert-base-uncased "distilbert/distilbert-base-uncased"
 huggingface-cli download --repo-type model --local-dir /gpfs/data/fs70824/LLMs_models_datasets/models/mistralai--Mistral-7B-Instruct-v0.3 "mistralai/Mistral-7B-Instruct-v0.3"
