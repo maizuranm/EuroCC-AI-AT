@@ -1,7 +1,7 @@
 # Large Language Models on Supercomputers
 
 
-Jupyter Notebooks containing exercises & lectures for the [Foundations of LLM Mastery](https://events.asc.ac.at/category/4/) training series of AI:AT – AI Factory Austria and ASC – Austrian Scientific Computing (course material development started within EuroCC Austria and was handed over to AI:AT – AI Factory Austria in autumn 2025).
+Jupyter Notebooks containing exercises & lectures for the [Foundations of LLM Mastery](https://events.asc.ac.at/category/4/) training series of AI:AT – AI Factory Austria and ASC – Austrian Scientific Computing (course material development started in 2024 within EuroCC Austria and was handed over to AI:AT – AI Factory Austria in autumn 2025).
 
 **Authors:**
 - Simeon Harrison (INiTS and AI:AT – AI Factory Austria; formerly ASC – Austrian Scientific Computing and EuroCC Austria)
