@@ -4,10 +4,10 @@
 Jupyter Notebooks containing exercises & lectures for the [Foundations of LLM Mastery](https://events.asc.ac.at/category/4/) training series of AI Factory Austria AI:AT and Austrian Scientific Computing (ASC) – course material development started in 2024 within EuroCC Austria and was handed over to AI Factory Austria AI:AT in autumn 2025.
 
 **Contents – Foundations of LLM Mastery:**
-- Prompt Engineering Essentials
-- Retrieval Augmented Generation
-- Fine-tuning on one GPU
-- Fine-tuning on multi GPUs
+- D1 – Prompt Engineering Essentials
+- D2 – Retrieval Augmented Generation
+- D3 – Fine-tuning on one GPU
+- D4 – Fine-tuning on multi GPUs
 
 **Authors:**
 - Simeon Harrison (INiTS and AI Factory Austria AI:AT; formerly Austrian Scientific Computing (ASC) and EuroCC Austria)
