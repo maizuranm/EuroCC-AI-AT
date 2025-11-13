@@ -20,3 +20,8 @@ huggingface-cli download --repo-type dataset --local-dir /gpfs/data/fs70824/LLMs
 huggingface-cli download --repo-type dataset --local-dir /gpfs/data/fs70824/LLMs_models_datasets/datasets/fancyzhx--ag_news "fancyzhx/ag_news"
 huggingface-cli download --repo-type dataset --local-dir /gpfs/data/fs70824/LLMs_models_datasets/datasets/abisee--cnn_dailymail "abisee/cnn_dailymail"
 ```
+GGUF files to be used with llama.cpp can be found at: 
+```
+wget https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/resolve/main/Meta-Llama-3.1-8B-Instruct-Q8_0.gguf?download=true
+wget https://huggingface.co/LLukas22/all-MiniLM-L6-v2-GGUF/resolve/main/all-minilm-l6-v2_q8_0.gguf?download=true
+```
