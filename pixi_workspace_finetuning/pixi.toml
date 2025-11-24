@@ -1,0 +1,91 @@
+[workspace]
+authors = ["Martin Pfister <martin.pfister@tuwien.ac.at>"]
+channels = ["conda-forge"]
+name = "pixi_llm_ft"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[activation.env]
+LD_LIBRARY_PATH = "${CONDA_PREFIX}/lib:${LD_LIBRARY_PATH}"
+
+[dependencies]
+python = ">=3.12,<3.13"
+libstdcxx-ng = ">=15.2.0,<16"
+cuda-toolkit = ">=12.8.0,<12.9.0"
+libaio = ">=0.3.113,<0.4"
+
+[system-requirements]
+cuda = "12"
+
+[pypi-dependencies]
+peft = "*"
+accelerate = "*"
+bitsandbytes = "*"
+dask = "*"
+datasets = "*"
+deepspeed = "*"
+einops = "*"
+evaluate = "*"
+huggingface_hub = "*"
+transformers = "*"
+matplotlib = "*"
+nltk = "*"
+numpy = "*"
+pandas = "*"
+pygithub = "*"
+scipy = "*"
+scikit-learn = "*"
+seaborn = "*"
+sentencepiece = "*"
+tensorboard = "*"
+tiktoken = "*"
+wandb = "*"
+snappy = "*"
+pyarrow = "*"
+polars = "*"
+# jupyterhub = "*"
+# jupyterthemes = "*"
+jupyterlab = "*"
+ipywidgets = "*"
+jupyter-resource-usage = "*"
+jupyter-server-proxy = "*"
+jupyterlab-spellchecker = "*"
+jupyterlab-search-replace = "*"
+jupyterlab-lsp = "*"
+jupyterlab_nvdashboard = "*"
+jupyterlab-tensorboard-pro = "*"
+python-lsp-server = "*"
+black = "*"
+isort = "*"
+pytest = "*"
+graphviz = "*"
+pydot = "*"
+yfinance = "*"
+batchspawner = "*"
+jupyterlab-git = "*"
+# New packages for Simeon and Martin's LLM course:
+nvidia-ml-py3 = "*"  # to read GPU memory usage
+jellyfish = "*"  # to calculate levenshtein distance
+gradio = "*"  # for simple html interfaces
+sacrebleu = "*"  # for evaluation and metrics
+rouge-score = "*"  # for evaluation and metrics
+bertviz = "*"  # to visualize attention
+llmcompressor = "*"
+# autoawq = "*"
+# trl = "<0.9.0"
+trl = "*"
+# vllm = ">=0.9"
+# vllm = "*"
+openai = "*"
+torch = ">=2.9.0,<2.10.0"
+# torch = ">=2.7.0,<2.8.0"
+# flash-attn = "*"
+# flash-attn = ">=2.7.1,<=2.8.2"
+# flash-attn = "==v2.7.4.post1"
+unsloth = ">=2025.8"
+liger-kernel = ">=0.6.3, <0.7"
+# unsloth[flashattention] = "*"
+# xformers = "<0.0.27"
+
